@@ -72,4 +72,4 @@ Turns a picture of a floor plan into an interactive office map. Claude Code does
 </tr>
 </table>
 
-Also: **[IconForge](https://github.com/FlozzyDev/IconForge)**, which turns a picture into a clean SVG with few points, and **[floorplan-tracer](https://github.com/FlozzyDev/floorplan-tracer)**, the computer-vision approach that Floor Map Maker replaced.
+Also: **[IconForge](https://github.com/FlozzyDev/IconForge)**, which turns a picture into a clean SVG with few points ([project site](https://iconforge.flozzydev.workers.dev)), and **[floorplan-tracer](https://github.com/FlozzyDev/floorplan-tracer)**, the computer-vision approach that Floor Map Maker replaced.
