@@ -1,6 +1,6 @@
 ## Dallin Hale
 
-Software engineer. I build full-stack web apps and machine-learning pipelines, mostly in TypeScript and Python, and I like work where the result can be measured.
+Software engineer. I build full-stack web apps and AI pipelines, mostly in TypeScript and Python, and I like work where the result can be measured.
 
 [LinkedIn](https://www.linkedin.com/in/dallin-hale-3b5766354/)
 
